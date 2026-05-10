@@ -1,0 +1,8 @@
+# Ignore executable files
+*.exe
+*.o
+*.out
+
+# Ignore build folders (kalau kamu pakai CMake/VS nantinya)
+.vscode/
+build/
